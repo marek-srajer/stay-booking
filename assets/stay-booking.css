@@ -1,0 +1,14 @@
+/* Neutral defaults. A theme can override with --sb-accent, --sb-border and --sb-error. */
+.sb-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 1.25rem; max-width: 46rem; }
+.sb-form .sb-wide { grid-column: 1 / -1; }
+.sb-field label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.sb-field input, .sb-field select, .sb-field textarea { width: 100%; box-sizing: border-box; padding: .6rem .7rem; border: 1px solid var(--sb-border, #8c8f94); border-radius: 4px; font: inherit; background: #fff; }
+.sb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.sb-errors { grid-column: 1 / -1; border-left: 4px solid var(--sb-error, #b32d2e); padding: .5rem 1rem; margin-bottom: 1rem; background: #fff; }
+.sb-errors ul { margin: 0; padding-left: 1.1rem; }
+.sb-total { min-height: 1.5em; font-weight: 600; }
+.sb-total.sb-warn { color: var(--sb-error, #b32d2e); }
+.sb-button { padding: .75rem 1.5rem; border: 0; border-radius: 4px; background: var(--sb-accent, #2271b1); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.sb-summary { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; }
+.sb-summary dt { font-weight: 600; }
+.sb-summary dd { margin: 0; }
